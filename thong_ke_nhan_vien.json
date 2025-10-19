@@ -1,0 +1,30 @@
+{
+    "TenCongTy": "Công ty Giải pháp Kỹ thuật số ABC",
+    "DiaChi": "Số 10, Đường Phố A, Hà Nội",
+    "DonVi": [
+        {
+            "TenDonVi": "Phòng Phát triển Phần mềm",
+            "NhanVien": [
+                {},
+                {},
+                {},
+                {},
+                {}
+            ]
+        },
+        {
+            "TenDonVi": "Phòng Marketing",
+            "NhanVien": [
+                {},
+                {},
+                {}
+            ]
+        },
+        {
+            "TenDonVi": "Phòng Kế toán",
+            "NhanVien": [
+                {}
+            ]
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DanhSachSinhVien>
+    <SinhVien MaSV="21001">
+        <Ten>Lê Văn Thành</Ten>
+        <NamSinh>2003</NamSinh>
+        <Lop>Kỹ Thuật Phần Mềm 1</Lop>
+        <GioiTinh>Nam</GioiTinh>
+    </SinhVien>
+
+    <SinhVien MaSV="21002">
+        <Ten>Trần Thị Mai</Ten>
+        <NamSinh>2002</NamSinh>
+        <Lop>Kỹ Thuật Phần Mềm 2</Lop>
+        <GioiTinh>Nữ</GioiTinh>
+    </SinhVien>
+
+    <SinhVien MaSV="21003">
+        <Ten>Phạm Quang Hải</Ten>
+        <NamSinh>2004</NamSinh>
+        <Lop>Công Nghệ Thông Tin 3</Lop>
+        <GioiTinh>Nam</GioiTinh>
+    </SinhVien>
+</DanhSachSinhVien>
